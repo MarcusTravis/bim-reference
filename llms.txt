@@ -11,7 +11,7 @@ There are no ads and no affiliate links. Official-site links go straight to each
 - Scanning and drone popularity is an editorial rating: the Confluence survey is software-only, and no product-level scanner or drone survey was found.
 - Cost: Free / $ / $$ / $$$ / $$$$. Software uses a published annual price for one commercial seat; hardware uses a purchase-price band for one unit or kit. Captions cite an official or reseller price, or mark the band as an estimate. No dollar amounts are invented.
 - Learning curve: an editorial rating (Gentler / Moderate / Steep), not a test score.
-- Product data last checked: Nov 13, 2026. Site last updated: Nov 20, 2026.
+- Product data last checked: Nov 13, 2026. Site last updated: Nov 24, 2026.
 
 ## Sections
 

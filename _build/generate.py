@@ -9,8 +9,9 @@ from seo_content import SEO
 CANON = "https://bimchart.net"
 CHECKED, CHECKED_ISO = "Nov 13, 2026", "2026-11-13"   # when product data was last researched
 NOV14, NOV14_ISO = "Nov 14, 2026", "2026-11-14"     # date of the Nov 14 search/nav release (historical log entries)
-UPDATED, UPDATED_ISO = "Nov 20, 2026", "2026-11-20"   # when the site itself last changed
-ASSET_V = "20261120a"  # bump to bust browser caches for theme.css / *.js
+NOV20, NOV20_ISO = "Nov 20, 2026", "2026-11-20"     # date of the Nov 20 SEO/AI-search pass (historical log entries)
+UPDATED, UPDATED_ISO = "Nov 24, 2026", "2026-11-24"   # when the site itself last changed
+ASSET_V = "20261124a"  # bump to bust browser caches for theme.css / *.js
 import re as _re
 def row_id(name):
     return "p-" + _re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
@@ -68,8 +69,6 @@ COMMON_HOW = """
 <li><strong>Cost</strong> is a five-step scale (Free / $ / $$ / $$$ / $$$$). See “How cost is rated” for the band definitions on this page. Captions cite a source or say the rating is an estimate.</li>
 """
 
-FONTS = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap"
-
 def e(s):
     return H.escape(s, quote=True)
 
@@ -104,10 +103,8 @@ def head(title, description, path, ld=None):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FONTS}" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/rajdhani-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/theme.css?v={ASSET_V}">
 <script src="/nav.js?v={ASSET_V}" defer></script>
 {jsonld({"@context": "https://schema.org", "@graph": ld}) if ld else ""}</head>
@@ -494,9 +491,14 @@ def write_updates():
     </div>
     <div class="log">
       <h2>Clearer answers and search clean-up</h2>
-      <p><time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
+      <p><time datetime="{NOV20_ISO}">{NOV20}</time></p>
       <p>Each guide now opens with a short, plain-English answer to its main question (for example, which modeling software firms use most) and ends with a short FAQ. Every fact in them comes from the chart rows and source notes already on the page. The homepage has the same intro and FAQ.</p>
       <p>Every chart now loads with its rows already in the page, so it appears without waiting for JavaScript and does not jump as it loads. Filters, search, and sorting still work the same. Product images load lazily. Pages have clearer titles and descriptions, structured data, a sitemap with real last-changed dates, and a short <a href="/llms.txt">llms.txt</a> summary for AI search tools. Links now use the site’s clean addresses (for example /modeling). No product data or ratings changed. “Data last checked” stays {CHECKED}.</p>
+    </div>
+    <div class="log">
+      <h2>Self-hosted fonts</h2>
+      <p><time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
+      <p>The site now serves IBM Plex Sans, IBM Plex Mono, and Rajdhani from its own files instead of loading them from Google Fonts, so a visit no longer contacts Google just to draw the page. The typefaces and weights are unchanged.</p>
     </div>
   </article>
 </div>
@@ -518,7 +520,8 @@ def write_404():
 <link rel="icon" href="{CANON}/favicon.ico" sizes="any">
 <link rel="icon" href="{CANON}/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{CANON}/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap">
+<link rel="preload" href="{CANON}/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{CANON}/fonts/rajdhani-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{CANON}/theme.css?v={ASSET_V}">
 <script src="{CANON}/nav.js?v={ASSET_V}" defer></script>
 <script>
@@ -573,6 +576,7 @@ def write_meta(stats):
         "  Referrer-Policy: strict-origin-when-cross-origin\n"
         "  X-Frame-Options: SAMEORIGIN\n"
         "\n/icons/*\n  Cache-Control: public, max-age=2592000\n"
+        "\n/fonts/*\n  Cache-Control: public, max-age=2592000\n"
         "\n/og-image.png\n  Cache-Control: public, max-age=2592000\n"
         "\n/theme.css\n  Cache-Control: public, max-age=86400\n"
         "\n/*.js\n  Cache-Control: public, max-age=86400\n"
@@ -699,7 +703,7 @@ First-column visuals are official vendor product photos, stored locally, when th
 
 On viewports 1099 px and narrower, the sticky top navigation collapses to a single compact bar with a hamburger menu button instead of wrapping to multiple lines. The menu is a keyboard-accessible disclosure (aria-expanded, aria-controls, Escape and click-outside to close) and the current page stays marked with aria-current. Desktop navigation is unchanged. Applied to every page, including the homepage, all seven section guides, Updates, and the 404 page.
 
-## {UPDATED} — Search and AI-search pass
+## {NOV20} — Search and AI-search pass
 
 - Unique, descriptive `<title>` and meta description on every page (home, seven guides, Updates); one H1 per page; Updates log entries are now H2s. Canonicals, `og:url`, and the sitemap all use the clean URLs Cloudflare Pages serves (`/modeling`); internal links now point at those URLs directly instead of `*.html` (which 308-redirects). Added `twitter:image:alt`, `robots` max-image-preview, and `theme-color`. The 404 page stays `noindex` and out of the sitemap.
 - Each guide opens with a short plain-English answer to its main question and ends with a visible 4-question FAQ; the homepage has an intro and a 5-question FAQ. Text is written from facts already on the charts and in each page's “Sources and limits” (Confluence 2025, European Architectural Barometer Q4 2025, G2, BuiltWorlds 2026, official/reseller prices). No new numbers.
@@ -708,6 +712,10 @@ On viewports 1099 px and narrower, the sticky top navigation collapses to a sing
 - `sitemap.xml` has `<lastmod>` from git history; `robots.txt` allows everyone and names GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot, and others; new `/llms.txt` summary; IndexNow key file `{INDEXNOW_KEY}.txt`.
 - Google Fonts CSS loads without blocking first paint; static icons/CSS/JS get cache headers; the Ko-fi footer link is underlined so it is distinguishable in text (wording unchanged). Each guide links to the other guides.
 - Product data, ratings, and sources did not change. “Data last checked” stays {CHECKED}.
+
+## {UPDATED} — Self-hosted fonts
+
+IBM Plex Sans (400–700, variable latin woff2), IBM Plex Mono (400, 500), and Rajdhani (600, 700) are now served from `/fonts` with `@font-face` rules in `theme.css`. Google Fonts `<link>` and preconnect tags were removed from every page. The files are the same latin subsets Google Fonts was already serving. All three families are licensed under the SIL Open Font License; the license texts are in `/fonts`. Look, weights, and typography CSS are unchanged.
 """)
     print("wrote sitemap, robots, _headers, README, CHANGELOG")
 

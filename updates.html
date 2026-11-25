@@ -26,13 +26,11 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap"></noscript>
-<link rel="stylesheet" href="/theme.css?v=20261120a">
-<script src="/nav.js?v=20261120a" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://bimchart.net/#website", "url": "https://bimchart.net/", "name": "BIM Reference Library", "alternateName": "bimchart.net", "inLanguage": "en", "description": "Free, ad-free comparison charts for BIM software and reality-capture hardware."}, {"@type": "WebPage", "@id": "https://bimchart.net/updates#webpage", "url": "https://bimchart.net/updates", "name": "Updates & Changelog · BIM Reference Library", "description": "A plain-English changelog for bimchart.net: new sections, chart and rating changes, data checks, and site fixes, with dates.", "isPartOf": {"@id": "https://bimchart.net/#website"}, "inLanguage": "en", "dateModified": "2026-11-20", "breadcrumb": {"@id": "https://bimchart.net/updates#breadcrumb"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bimchart.net/"}, {"@type": "ListItem", "position": 2, "name": "Updates", "item": "https://bimchart.net/updates"}], "@id": "https://bimchart.net/updates#breadcrumb"}]}</script>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/rajdhani-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/theme.css?v=20261124a">
+<script src="/nav.js?v=20261124a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://bimchart.net/#website", "url": "https://bimchart.net/", "name": "BIM Reference Library", "alternateName": "bimchart.net", "inLanguage": "en", "description": "Free, ad-free comparison charts for BIM software and reality-capture hardware."}, {"@type": "WebPage", "@id": "https://bimchart.net/updates#webpage", "url": "https://bimchart.net/updates", "name": "Updates & Changelog · BIM Reference Library", "description": "A plain-English changelog for bimchart.net: new sections, chart and rating changes, data checks, and site fixes, with dates.", "isPartOf": {"@id": "https://bimchart.net/#website"}, "inLanguage": "en", "dateModified": "2026-11-24", "breadcrumb": {"@id": "https://bimchart.net/updates#breadcrumb"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bimchart.net/"}, {"@type": "ListItem", "position": 2, "name": "Updates", "item": "https://bimchart.net/updates"}], "@id": "https://bimchart.net/updates#breadcrumb"}]}</script>
 </head>
 <body>
 <div class="page-bg"></div>
@@ -226,6 +224,11 @@
       <p><time datetime="2026-11-20">Nov 20, 2026</time></p>
       <p>Each guide now opens with a short, plain-English answer to its main question (for example, which modeling software firms use most) and ends with a short FAQ. Every fact in them comes from the chart rows and source notes already on the page. The homepage has the same intro and FAQ.</p>
       <p>Every chart now loads with its rows already in the page, so it appears without waiting for JavaScript and does not jump as it loads. Filters, search, and sorting still work the same. Product images load lazily. Pages have clearer titles and descriptions, structured data, a sitemap with real last-changed dates, and a short <a href="/llms.txt">llms.txt</a> summary for AI search tools. Links now use the site’s clean addresses (for example /modeling). No product data or ratings changed. “Data last checked” stays Nov 13, 2026.</p>
+    </div>
+    <div class="log">
+      <h2>Self-hosted fonts</h2>
+      <p><time datetime="2026-11-24">Nov 24, 2026</time></p>
+      <p>The site now serves IBM Plex Sans, IBM Plex Mono, and Rajdhani from its own files instead of loading them from Google Fonts, so a visit no longer contacts Google just to draw the page. The typefaces and weights are unchanged.</p>
     </div>
   </article>
 </div>

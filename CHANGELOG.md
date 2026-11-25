@@ -95,3 +95,7 @@ On viewports 1099 px and narrower, the sticky top navigation collapses to a sing
 - `sitemap.xml` has `<lastmod>` from git history; `robots.txt` allows everyone and names GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot, and others; new `/llms.txt` summary; IndexNow key file `5916874163ae4f16d2478a185d0e2679.txt`.
 - Google Fonts CSS loads without blocking first paint; static icons/CSS/JS get cache headers; the Ko-fi footer link is underlined so it is distinguishable in text (wording unchanged). Each guide links to the other guides.
 - Product data, ratings, and sources did not change. “Data last checked” stays Nov 13, 2026.
+
+## Nov 24, 2026 — Self-hosted fonts
+
+IBM Plex Sans (400–700, variable latin woff2), IBM Plex Mono (400, 500), and Rajdhani (600, 700) are now served from `/fonts` with `@font-face` rules in `theme.css`. Google Fonts `<link>` and preconnect tags were removed from every page. The files are the same latin subsets Google Fonts was already serving. All three families are licensed under the SIL Open Font License; the license texts are in `/fonts`. Look, weights, and typography CSS are unchanged.
