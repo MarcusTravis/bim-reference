@@ -169,20 +169,6 @@
     "file": "bird-tools.png",
     "source": "Official Bird Tools logo from birdtools-developers.com/images/logo.png, fitted on a tile, checked Nov 2026."
   },
-  "coins": {
-    "official": false,
-    "file": "coins.png",
-    "source": "Generated initials tile (CO) \u2014 no official desktop/app icon found this session, checked Nov 2026.",
-    "initials": "CO",
-    "color": "#0055A5"
-  },
-  "unifi": {
-    "official": false,
-    "file": "unifi.png",
-    "source": "Generated initials tile (U) \u2014 no official desktop/app icon found this session, checked Nov 2026.",
-    "initials": "U",
-    "color": "#2E6BFF"
-  },
   "xrev-transmit": {
     "official": true,
     "file": "xrev-transmit.png",
@@ -191,7 +177,7 @@
   "agacad": {
     "official": false,
     "file": "agacad.png",
-    "source": "Generated initials tile (AG) \u2014 no official desktop/app icon found this session, checked Nov 2026.",
+    "source": "Generated initials tile (AG) \u2014 kept for Be.Smart (formerly AGACAD); no official Be.Smart app icon found, checked Dec 2026.",
     "initials": "AG",
     "color": "#0B5CAB"
   },
@@ -292,16 +278,6 @@
     "file": "leica-blk2go.png",
     "source": "Official Leica BLK2GO product image from leica-geosystems.com, checked Nov 2026."
   },
-  "leica-p50": {
-    "official": true,
-    "file": "leica-p50.png",
-    "source": "Official Leica ScanStation P-series product image from leica-geosystems.com, checked Nov 2026."
-  },
-  "leica-rtc360": {
-    "official": true,
-    "file": "leica-rtc360.png",
-    "source": "Official Leica RTC360 product photograph from leica-geosystems.com, cropped to the scanner, checked Nov 2026."
-  },
   "trimble-x12": {
     "official": true,
     "file": "trimble-x12.png",
@@ -316,16 +292,6 @@
     "official": true,
     "file": "navvis-vlx.png",
     "source": "Official NavVis VLX product image from navvis.com (datasheet hero), checked Nov 2026."
-  },
-  "dji-m350": {
-    "official": true,
-    "file": "dji-m350.png",
-    "source": "Official DJI Matrice 350 RTK product image from enterprise.dji.com, checked Nov 2026."
-  },
-  "dji-mavic-3e": {
-    "official": true,
-    "file": "dji-mavic-3e.png",
-    "source": "Official DJI Mavic 3 Enterprise product image from enterprise.dji.com, checked Nov 2026."
   },
   "dji-matrice-4e": {
     "official": true,
@@ -345,7 +311,7 @@
   "ebee-x": {
     "official": true,
     "file": "ebee-x.png",
-    "source": "Official eBee X product image from eaglenxt.com (AgEagle), checked Nov 2026."
+    "source": "Official eBee X product image from eaglenxt.com (EagleNXT, formerly AgEagle), checked Nov 2026."
   },
   "emesent-hovermap": {
     "official": true,
@@ -362,11 +328,6 @@
     "file": "faro-orbis.png",
     "source": "Generated illustration tile. No clean official Orbis packshot was fetched this session (faro.com timed out), checked Nov 2026."
   },
-  "faro-zeb-horizon": {
-    "official": false,
-    "file": "faro-zeb-horizon.png",
-    "source": "Generated illustration tile. No clean official ZEB Horizon packshot was fetched this session, checked Nov 2026."
-  },
   "navvis-mlx": {
     "official": false,
     "file": "navvis-mlx.png",
@@ -381,5 +342,22 @@
     "official": false,
     "file": "wingtra-ray.png",
     "source": "Generated illustration tile. Official Wingtra pages showed in-flight / payload photos rather than a clean airframe packshot, checked Nov 2026."
+  },
+  "content-catalog": {
+    "official": false,
+    "file": "content-catalog.png",
+    "source": "Generated initials tile (CC) in the same style as the earlier UNIFI tile \u2014 Autodesk does not publish a separate Content Catalog app icon that could be fetched, checked Dec 2026.",
+    "initials": "CC",
+    "color": "#2E6BFF"
+  },
+  "leica-rtc-series": {
+    "official": true,
+    "file": "leica-rtc-series.png",
+    "source": "Official Leica RTC300 product image from leica-geosystems.com (RTC series page), cropped to the scanner, checked Dec 2026."
+  },
+  "dji-m400": {
+    "official": true,
+    "file": "dji-m400.png",
+    "source": "Official DJI Matrice 400 product image (og:image) from enterprise.dji.com, cropped to the aircraft, checked Dec 2026."
   }
 }

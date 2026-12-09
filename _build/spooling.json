@@ -18,7 +18,7 @@
     "url": "https://www.autodesk.com/products/advance-steel/overview",
     "cost": 3,
     "costSourced": false,
-    "costCaption": "Autodesk's buy page did not show a numeric price in this session. Authorized resellers list about $2,450\u2013$2,600/year. Editorial estimate $$$ \u00b7 checked Nov 2026.",
+    "costCaption": "Autodesk's buy page did not show a numeric price in this session. Authorized resellers list about $2,450\u2013$2,600/year. Editorial estimate $$$ \u00b7 checked Dec 2026.",
     "icon": "advance-steel",
     "iconOfficial": false
   },
@@ -209,7 +209,7 @@
     "url": "https://www.victaulic.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Official store: $200 per license for the 2026 and 2027 versions (victaulicsoftware.com/store, checked Nov 2026). Sold as a versioned purchase, not clearly an annual subscription.",
+    "costCaption": "Official store: $200 per license for the 2026 and 2027 versions (victaulicsoftware.com/store, checked Dec 2026). Sold as a versioned purchase, not clearly an annual subscription.",
     "icon": "victaulic",
     "iconOfficial": true
   }

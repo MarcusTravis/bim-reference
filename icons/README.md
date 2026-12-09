@@ -48,36 +48,33 @@ These 128×128 PNG files are the first-column desktop-style icons on the section
 
 ## Generated
 
-Nine products still use generated initials tiles. No distinct official app icon or product mark could be fetched this session (vendor pages blocked a bot client, redirected, or only exposed a parent-brand mark already used by another row).
+Eight products still use generated initials tiles. No distinct official app icon or product mark could be fetched this session (vendor pages blocked a bot client, redirected, or only exposed a parent-brand mark already used by another row).
 
 - `advance-steel.png` — generated initials tile (AS). Autodesk product/overview and DAM icon paths returned HTTP 403 or 404.
-- `agacad.png` — generated initials tile (AG). agacad.com now redirects to Arkance Be.Smart; no AGACAD-specific app icon was found.
+- `agacad.png` — generated initials tile (AG), used for Be.Smart (formerly AGACAD). agacad.com now redirects to ARKANCE Be.Smart; no Be.Smart app icon was found.
 - `bim-collaborate-pro.png` — generated initials tile (CP). Autodesk product/overview and DAM icon paths returned HTTP 403 or 404. The Autodesk Construction Cloud / BIM 360 marks were not used because they are different products.
-- `coins.png` — generated initials tile (CO). The Access Group COINS page did not expose a distinct official COINS product mark (customer/partner logos were not used).
+- `content-catalog.png` — generated initials tile (CC) for Autodesk Content Catalog (formerly UNIFI Pro), made in the same blue style as the old UNIFI tile, Dec 2026. Autodesk does not expose a separate Content Catalog app icon that could be fetched.
 - `fabrication.png` — generated initials tile (F). Autodesk product/overview and DAM icon paths returned HTTP 403 or 404.
 - `navisworks.png` — generated initials tile (N). Autodesk product/overview and DAM icon paths returned HTTP 403 or 404.
 - `sysque.png` — generated initials tile (SQ). No official SysQue app icon was found; the Trimble corporate mark was not reused because Trimble Connect already has its own icon.
 - `tekla-powerfab.png` — generated initials tile (PF). No official PowerFab-specific app icon was found; the Tekla corporate mark was not reused because Tekla Structures already uses it.
-- `unifi.png` — generated initials tile (U). unifilabs.com redirects to autodesk.com/products/autodesk-docs/features/content-catalog, which returned HTTP 403.
 
 ## Hardware photos (scanning and drones)
 
 Official vendor product photos, stored as 128×128 rounded tiles, checked Nov 2026:
 
 - `matterport-pro3.png` — Official Matterport Pro3 product photo from matterport.com.
-- `leica-rtc360.png` — Official Leica RTC360 photograph from leica-geosystems.com, cropped to the scanner.
+- `leica-rtc-series.png` — Official Leica RTC300 product image from the leica-geosystems.com RTC series page, cropped to the scanner (Dec 2026).
 - `leica-blk360.png` — Official Leica BLK360 product image from leica-geosystems.com.
 - `leica-blk2go.png` — Official Leica BLK2GO product image from leica-geosystems.com.
-- `leica-p50.png` — Official Leica ScanStation P-series product image from leica-geosystems.com.
 - `trimble-x9.png` — Official Trimble X9 product image from geospatial.trimble.com.
 - `trimble-x12.png` — Official Trimble X12 product image from geospatial.trimble.com.
 - `navvis-vlx.png` — Official NavVis VLX product image from navvis.com.
 - `emesent-hovermap.png` — Official Emesent Hovermap photograph from emesent.com.
-- `dji-m350.png` — Official DJI Matrice 350 RTK product image from enterprise.dji.com.
-- `dji-mavic-3e.png` — Official DJI Mavic 3 Enterprise product image from enterprise.dji.com.
+- `dji-m400.png` — Official DJI Matrice 400 product image from enterprise.dji.com, cropped to the aircraft (Dec 2026).
 - `dji-matrice-4e.png` — Official DJI Matrice 4 Series product image from enterprise.dji.com.
 - `skydio-x10.png` — Official Skydio X10 product image from skydio.com, cropped to the aircraft.
 - `freefly-astro.png` — Official Freefly Astro photograph from freeflysystems.com, cropped to the aircraft.
-- `ebee-x.png` — Official eBee X product image from eaglenxt.com (AgEagle).
+- `ebee-x.png` — Official eBee X product image from eaglenxt.com (EagleNXT, formerly AgEagle).
 
-Generated illustration tiles (no clean official packshot fetched this session): `faro-focus.png`, `faro-orbis.png`, `faro-zeb-horizon.png`, `navvis-mlx.png`, `autel-evo-max-4t.png`, `wingtra-ray.png`.
+Generated illustration tiles (no clean official packshot fetched this session): `faro-focus.png`, `faro-orbis.png`, `navvis-mlx.png`, `autel-evo-max-4t.png`, `wingtra-ray.png`.

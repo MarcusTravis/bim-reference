@@ -21,7 +21,7 @@ Popularity scores are 1–5 judgments (halves allowed), relative to other produc
 ### Product counts at launch
 
 - Modeling: 11 (sourced 11, editorial 0)
-- Revit add-ins: 12 (sourced 10, editorial 2)
+- Revit add-ins: 11 (sourced 9, editorial 2)
 - Coordination & clash: 9 (sourced 6, editorial 3)
 - Spooling & fabrication: 9 (sourced 2, editorial 7)
 - Visualization: 9 (sourced 8, editorial 1)
@@ -99,3 +99,16 @@ On viewports 1099 px and narrower, the sticky top navigation collapses to a sing
 ## Nov 24, 2026 — Self-hosted fonts
 
 IBM Plex Sans (400–700, variable latin woff2), IBM Plex Mono (400, 500), and Rajdhani (600, 700) are now served from `/fonts` with `@font-face` rules in `theme.css`. Google Fonts `<link>` and preconnect tags were removed from every page. The files are the same latin subsets Google Fonts was already serving. All three families are licensed under the SIL Open Font License; the license texts are in `/fonts`. Look, weights, and typography CSS are unchanged.
+
+## Dec 8, 2026 — December 2026 data check
+
+Every row on all seven charts was re-checked for version, price, ownership, and link status (all 77 outbound URLs requested over HTTP; redirects updated when the destination is the same product). Popularity ratings are unchanged. Sources, all checked December 2026:
+
+- Modeling: Rhino 9 released Oct 28, 2026, $995 new license (rhino3d.com/sales); VisualARQ 3 $795, RhinoARQ $1,695, VisualARQ 3.13 supports Rhino 9 (visualarq.com). Bentley OpenBuildings Designer “Starting at $3,844.00 USD” 12-month license (bentley.com eStore) — cost $$$$ estimate → $$$ cited. BricsCAD: Bricsys is now Octave (Hexagon spin-off completed May 28, 2026); BricsCAD BIM €901/year single seat (bricscad.octave.com). Unchanged: Revit $3,005, AutoCAD $2,095, SketchUp Pro $399, Forma $700, Archicad $2,414/$2,840/$5,700, ALLPLAN, Vectorworks $1,530. Link updates: SketchUp → sketchup.trimble.com/en, Archicad → graphisoft.com/en-us/plans-and-products/archicad/, OpenBuildings → bentley.com/en/products/openbuildings-designer/, BricsCAD → bricscad.octave.com/bricscad/bim.
+- Revit add-ins: COINS Auto-Section Box removed (Autodesk App Store link now ends at a marketplace 404; no official download). UNIFI Pro → Autodesk Content Catalog (unifilabs.com redirects to Autodesk; Content Catalog included at no extra cost with Forma Data Management / Essentials, per the Autodesk Content Catalog FAQ); cost Free (included), new generated “CC” tile. AGACAD → Be.Smart by ARKANCE (agacad.com now shows ARKANCE Be.Smart). RevitLookup → github.com/lookup-foundation/RevitLookup. CTC → ctcsoftware.com, Xrev → xrev.com.au. Unchanged: AVAIL $250, DiRoots, Ideate $495/$795/$2,495, Bird Tools.
+- Coordination: BIM Collaborate Pro → Autodesk Forma Design Collaboration (name only; CAD Masters $925 listing still cited). Newforma Konekt link was broken (redirected to an image) → newforma.com/newforma-konekt/. BIMcollab → bimcollab.com/en/. Unchanged: Navisworks Manage $2,835, Solibri, Revizto, Dalux, Verity, Trimble Connect.
+- Spooling: no changes (Victaulic $200; Advance Steel and Fabrication pages still show no numeric price).
+- Visualization: D5 Render Pro $360/year (d5render.com/posts/d5-pricing-update, Nov 3, 2026) — caption now sourced. Chaos Vantage via V-Ray Collection $1,210.80/year or Corona Collection $994.80/year (chaos.com/pricing). Enscape → chaos.com/enscape, Fuzor → kalloctech.com. Unchanged: Enscape $574.80, Twinmotion $445, 3ds Max $2,010, Lumion, V-Ray $540, Veras $348.
+- Scanning: Leica’s June 9, 2026 release says the RTC300/500/700 series replaces the RTC360/LT and ScanStation P30/P40/P50. RTC360 row → Leica RTC series (official shop $46,000 for the RTC300 kit; specs from the official spec sheet; new photo tile from Leica’s RTC300 image). P50 removed. FARO ZEB Horizon removed (discontinued; Orbis is the successor). FARO maker → FARO Insight (AMETEK). Orbis link (404) → faro.com/en/Products/Hardware/FARO-Orbis-Mobile-Laser-Scanner; NavVis VLX 3 → navvis.com/vlx-3; BLK360 → its new Leica URL. Unchanged: BLK360 $26,500, BLK2GO $37,500, Matterport Pro3 $1,995, FARO Focus and Orbis Moss Geospatial prices.
+- Drones: DJI Matrice 350 RTK → DJI Matrice 400 (successor; official M400 page for 59 min / 6 kg; Vertex Unmanned M400 $10,450, Zenmuse L2 $15,490, L3 $17,400, P1 $6,500; rated on aircraft + L2 ≈ $26,000, band $$). DJI Mavic 3 Enterprise removed (production ended; Matrice 4E replaces it). Autel → EVO Max 4T V2 (autelrobotics.com/productdetail/evo-max-4t/). eBee X → EagleNXT (eaglenxt.com/products/drones/ebee-series/ebee-x/, 90 min). Unchanged: Matrice 4E $5,189; Skydio, Freefly, Wingtra, Autel, EagleNXT quote-only.
+- Not verified this pass: Vectorworks pricing page did not load directly (price kept from search-cited store figures); Kiwi Codes price; Freefly store (fetch got a 403); numeric prices for quote-only products.

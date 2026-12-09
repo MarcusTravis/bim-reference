@@ -19,14 +19,14 @@
     "url": "https://www.autodesk.com/products/navisworks/overview",
     "cost": 3,
     "costSourced": true,
-    "costCaption": "Official Autodesk list: Manage $2,835/year or $355/month; Simulate (review only) $1,145/year or $145/month (autodesk.com/products/navisworks/buy, checked Nov 2026). Rated on Manage.",
+    "costCaption": "Official Autodesk list: Manage $2,835/year or $355/month; Simulate (review only) $1,145/year or $145/month (autodesk.com/products/navisworks/buy, checked Dec 2026). Rated on Manage.",
     "icon": "navisworks",
     "iconOfficial": false
   },
   {
-    "name": "Autodesk BIM Collaborate Pro",
+    "name": "Autodesk Forma Design Collaboration (formerly BIM Collaborate Pro)",
     "maker": "Autodesk",
-    "knownFor": "Cloud worksharing and model coordination inside Autodesk Construction Cloud.",
+    "knownFor": "Cloud worksharing and model coordination in Autodesk\u2019s cloud; the new name for BIM Collaborate Pro.",
     "tags": [
       "Common data environment",
       "Coordination",
@@ -43,7 +43,7 @@
     "url": "https://www.autodesk.com/products/bim-collaborate/overview",
     "cost": 2,
     "costSourced": false,
-    "costCaption": "Now sold as Forma Design Collaboration. Autodesk's buy page did not expose a numeric price in this session. Authorized reseller CAD Masters lists $925/year. Editorial estimate $$ \u00b7 checked Nov 2026.",
+    "costCaption": "Autodesk renamed BIM Collaborate Pro to Forma Design Collaboration; its buy page did not expose a numeric price in this session. Authorized reseller CAD Masters lists $925/year. Editorial estimate $$ \u00b7 checked Dec 2026.",
     "icon": "bim-collaborate-pro",
     "iconOfficial": false
   },
@@ -68,7 +68,7 @@
     "url": "https://revizto.com/",
     "cost": 4,
     "costSourced": false,
-    "costCaption": "Plans are per-user, per-project, or enterprise; the pricing page asks you to talk to sales for a quote (revizto.com/pricing, checked Nov 2026). Editorial estimate $$$$ (quote-only).",
+    "costCaption": "Plans are per-user, per-project, or enterprise; the pricing page asks you to talk to sales for a quote (revizto.com/pricing, checked Dec 2026). Editorial estimate $$$$ (quote-only).",
     "icon": "revizto",
     "iconOfficial": true
   },
@@ -98,7 +98,7 @@
   {
     "name": "Newforma Konekt (formerly BIM Track)",
     "maker": "Newforma",
-    "knownFor": "BIM issue tracking connected to Revit, Navisworks, and other viewers, now under the Newforma name.",
+    "knownFor": "BIM issue tracking connected to Revit, Navisworks, and other viewers, now the BIM Track plan inside Newforma Konekt.",
     "tags": [
       "Issue tracking",
       "Coordination",
@@ -111,10 +111,10 @@
     "learn": "Moderate",
     "pro": "Structured BCF-style issues that can live with the model",
     "con": "The rebrand makes historical survey labels a bit messy",
-    "url": "https://www.newforma.com/konekt/",
+    "url": "https://www.newforma.com/newforma-konekt/",
     "cost": 4,
     "costSourced": false,
-    "costCaption": "No public list price found; Newforma sells Konekt by quote (newforma.com/konekt/, checked Nov 2026). Editorial estimate $$$$ (quote-only).",
+    "costCaption": "No public list price found; BIM Track is now a plan inside Newforma Konekt, sold by quote (newforma.com/newforma-konekt/, checked Dec 2026). Editorial estimate $$$$ (quote-only).",
     "icon": "konekt",
     "iconOfficial": true
   },
@@ -138,7 +138,7 @@
     "url": "https://www.solibri.com/",
     "cost": 2,
     "costSourced": true,
-    "costCaption": "Official: Starter \u20ac99/year; Essential \u20ac1,428/year (solibri.com/our-offerings, checked Nov 2026). Rated on Essential, the coordination/checking seat.",
+    "costCaption": "Official: Starter \u20ac99/year; Essential \u20ac1,428/year (solibri.com/our-offerings, checked Dec 2026). Rated on Essential, the coordination/checking seat.",
     "icon": "solibri",
     "iconOfficial": true
   },
@@ -185,7 +185,7 @@
     "learn": "Moderate",
     "pro": "BCF-native issue workflows that are not locked to one CDE",
     "con": "No independent 2025-2026 firm-survey count found this session",
-    "url": "https://www.bimcollab.com/",
+    "url": "https://www.bimcollab.com/en/",
     "cost": 2,
     "costSourced": true,
     "costCaption": "BIMcollab order/plans pages list Zoom Single at \u20ac60/user/month with annual billing (about \u20ac720/year) (helpcenter.bimcollab.com and order pages, checked Nov 2026).",
@@ -211,7 +211,7 @@
     "url": "https://www.clearedge3d.com/products/verity/",
     "cost": 4,
     "costSourced": false,
-    "costCaption": "No public list price found; ClearEdge3D / Topcon sells Verity by quote (clearedge3d.com/products/verity/, checked Nov 2026). Editorial estimate $$$$ (quote-only).",
+    "costCaption": "No public list price found; ClearEdge3D / Topcon sells Verity by quote (clearedge3d.com/products/verity/, checked Dec 2026). Editorial estimate $$$$ (quote-only).",
     "icon": "verity",
     "iconOfficial": true
   }

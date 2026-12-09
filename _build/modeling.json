@@ -10,7 +10,7 @@
       "MEP",
       "Windows"
     ],
-    "price": "Official list $3,005 / year or $380 / month (Autodesk, checked Nov 2026)",
+    "price": "Official list $3,005 / year or $380 / month (Autodesk, checked Dec 2026)",
     "pop": 5,
     "sourced": true,
     "popCaption": "94.7% of firms in the Confluence 2025 AEC Tech Stack Survey \u00b7 G2: 1,256 reviews, 4.6/5 \u00b7 checked Nov 2026",
@@ -20,7 +20,7 @@
     "url": "https://www.autodesk.com/products/revit/overview",
     "cost": 3,
     "costSourced": true,
-    "costCaption": "Official Autodesk list: $3,005/year or $380/month for a standard subscription (autodesk.com Revit subscription FAQ, checked Nov 2026).",
+    "costCaption": "Official Autodesk list: $3,005/year or $380/month for a standard subscription (autodesk.com Revit subscription FAQ, checked Dec 2026).",
     "icon": "revit",
     "iconOfficial": true
   },
@@ -45,7 +45,7 @@
     "url": "https://www.autodesk.com/products/autocad/overview",
     "cost": 3,
     "costSourced": true,
-    "costCaption": "Official Autodesk list: $2,095/year or $260/month (autodesk.com/products/autocad/buy, checked Nov 2026).",
+    "costCaption": "Official Autodesk list: $2,095/year or $260/month (autodesk.com/products/autocad/buy, checked Dec 2026).",
     "icon": "autocad",
     "iconOfficial": true
   },
@@ -67,10 +67,10 @@
     "learn": "Gentler",
     "pro": "Quick to learn and excellent for massing and client conversation models",
     "con": "BIM documentation depth is limited compared with Revit or Archicad",
-    "url": "https://www.sketchup.com/",
+    "url": "https://sketchup.trimble.com/en",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Official Trimble plans: Pro $399/year ($33.25/mo billed annually); Studio $859/year. Rated on Pro, the usual commercial desktop seat (sketchup.trimble.com/en/plans-and-pricing, checked Nov 2026).",
+    "costCaption": "Official Trimble plans: Pro $399/year ($33.25/mo billed annually); Studio $859/year. Rated on Pro, the usual commercial desktop seat (sketchup.trimble.com/en/plans-and-pricing, checked Dec 2026).",
     "icon": "sketchup",
     "iconOfficial": true
   },
@@ -95,7 +95,7 @@
     "url": "https://www.rhino3d.com/",
     "cost": 2,
     "costSourced": true,
-    "costCaption": "Perpetual licenses, not a subscription: RhinoARQ bundle $1,695, or Rhino 8 commercial about $995 plus VisualARQ 3 about $795 (visualarq.com/sales and McNeel Miami, checked Nov 2026). Rated on the first-year purchase.",
+    "costCaption": "Perpetual licenses, not a subscription: RhinoARQ bundle (Rhino + VisualARQ) $1,695, or Rhino 9 commercial $995 plus VisualARQ 3 $795 (rhino3d.com/sales and visualarq.com/sales, checked Dec 2026). Rhino 9 shipped Oct 28, 2026, and VisualARQ 3.13 supports it. Rated on the first-year purchase.",
     "icon": "rhino-visualarq",
     "iconOfficial": true
   },
@@ -119,7 +119,7 @@
     "url": "https://www.autodesk.com/products/forma/overview",
     "cost": 2,
     "costSourced": true,
-    "costCaption": "Forma Site Design official list: $700/year, $85/month, or $2,100 for 3 years. Also included in the AEC Collection (autodesk.com/products/forma-site-design/overview, checked Nov 2026).",
+    "costCaption": "Forma Site Design official list: $700/year, $85/month, or $2,100 for 3 years. Also included in the AEC Collection (autodesk.com/products/forma-site-design/overview, checked Dec 2026).",
     "icon": "forma",
     "iconOfficial": true
   },
@@ -164,10 +164,10 @@
     "learn": "Moderate",
     "pro": "Native macOS, strong documentation, and solid IFC round-trips",
     "con": "Much less common than Revit in US production offices",
-    "url": "https://graphisoft.com/solutions/archicad",
+    "url": "https://www.graphisoft.com/en-us/plans-and-products/archicad/",
     "cost": 3,
     "costSourced": true,
-    "costCaption": "Official US list: Archicad Studio $2,414/year per seat; Collaborate $2,840; Max $5,700 (graphisoft.com/en-us/pricing/, checked Nov 2026). Rated on Studio, the entry commercial seat.",
+    "costCaption": "Official US list: Archicad Studio $2,414/year per seat; Collaborate $2,840; Max $5,700 (graphisoft.com/en-us/pricing/, checked Dec 2026). Rated on Studio, the entry commercial seat.",
     "icon": "archicad",
     "iconOfficial": true
   },
@@ -188,10 +188,10 @@
     "learn": "Steep",
     "pro": "Fits civil and campus projects already standardized on Bentley",
     "con": "Small presence in typical building-design office surveys",
-    "url": "https://www.bentley.com/software/openbuildings-designer/",
-    "cost": 4,
-    "costSourced": false,
-    "costCaption": "No public list price confirmed on Bentley.com this session; sold as a subscription or quote. Editorial estimate $$$$ (quote-only enterprise) \u00b7 checked Nov 2026.",
+    "url": "https://www.bentley.com/en/products/openbuildings-designer/",
+    "cost": 3,
+    "costSourced": true,
+    "costCaption": "Official Bentley eStore: starting at $3,844 for a 12-month practitioner license (bentley.com/en/products/openbuildings-designer, checked Dec 2026). Enterprise licensing is by quote.",
     "icon": "openbuildings",
     "iconOfficial": true
   },
@@ -239,13 +239,13 @@
     "url": "https://www.allplan.com/",
     "cost": 3,
     "costSourced": true,
-    "costCaption": "Official shop: Concept $2,892/year; Basic $1,680; Professional $3,588; Ultimate $4,848 (allplan.com/en-US/shop/products, checked Nov 2026, excl. VAT). Rated on Concept, the essential BIM edition.",
+    "costCaption": "Official shop: Concept $2,892/year; Basic $1,680; Professional $3,588; Ultimate $4,848 (allplan.com/en-US/shop/products, checked Dec 2026, excl. VAT). Rated on Concept, the essential BIM edition.",
     "icon": "allplan",
     "iconOfficial": true
   },
   {
     "name": "BricsCAD BIM",
-    "maker": "Bricsys (Hexagon)",
+    "maker": "Octave (formerly Bricsys)",
     "knownFor": "DWG-compatible CAD with BIM tools, often considered as a lower-cost AutoCAD-class alternative.",
     "tags": [
       "Model authoring",
@@ -262,10 +262,10 @@
     "learn": "Moderate",
     "pro": "Familiar DWG workflows on Windows, macOS, and Linux",
     "con": "Very little evidence of use as a primary BIM platform in the 2025 firm survey",
-    "url": "https://www.bricsys.com/bricscad-bim",
+    "url": "https://bricscad.octave.com/bricscad/bim",
     "cost": 2,
-    "costSourced": false,
-    "costCaption": "US reseller Novedge lists $1,166/year for a 1-year single subscription (checked Nov 2026). A clear USD figure was not confirmed on bricsys.com this session. Editorial estimate $$.",
+    "costSourced": true,
+    "costCaption": "Official Octave BricsCAD store: BricsCAD BIM \u20ac901/year for a single-seat 1-year subscription (bricscad.octave.com, shown in euros, checked Dec 2026). Bricsys became part of Octave, the Hexagon spin-off completed May 2026. US-dollar pricing may differ.",
     "icon": "bricscad-bim",
     "iconOfficial": true
   }

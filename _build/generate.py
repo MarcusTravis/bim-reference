@@ -7,10 +7,12 @@ BUILD = ROOT / "_build"
 import sys as _sys; _sys.path.insert(0, str(BUILD))
 from seo_content import SEO
 CANON = "https://bimchart.net"
-CHECKED, CHECKED_ISO = "Nov 13, 2026", "2026-11-13"   # when product data was last researched
+CHECKED, CHECKED_ISO = "Dec 8, 2026", "2026-12-08"   # when product data was last researched
+NOV13, NOV13_ISO = "Nov 13, 2026", "2026-11-13"     # launch day and first data check (historical log entries)
 NOV14, NOV14_ISO = "Nov 14, 2026", "2026-11-14"     # date of the Nov 14 search/nav release (historical log entries)
 NOV20, NOV20_ISO = "Nov 20, 2026", "2026-11-20"     # date of the Nov 20 SEO/AI-search pass (historical log entries)
-UPDATED, UPDATED_ISO = "Nov 24, 2026", "2026-11-24"   # when the site itself last changed
+NOV24, NOV24_ISO = "Nov 24, 2026", "2026-11-24"     # self-hosted fonts release (historical log entries)
+UPDATED, UPDATED_ISO = "Dec 8, 2026", "2026-12-08"   # when the site itself last changed
 ASSET_V = "20261124a"  # bump to bust browser caches for theme.css / *.js
 import re as _re
 def row_id(name):
@@ -357,7 +359,7 @@ def write_home(counts, sections):
     cards = [
         ("modeling.html", f"{counts['modeling'][0]} tools", "Modeling", "Revit, SketchUp, Archicad, Tekla, AutoCAD, Rhino, and other authoring platforms."),
         ("revit-addins.html", f"{counts['revit-addins'][0]} add-ins", "Revit add-ins", "pyRevit, DiRoots, Ideate, CTC, content managers, and other daily Revit tools."),
-        ("coordination.html", f"{counts['coordination'][0]} tools", "Coordination &amp; clash", "Navisworks, BIM Collaborate, Revizto, Solibri, and issue-tracking tools."),
+        ("coordination.html", f"{counts['coordination'][0]} tools", "Coordination &amp; clash", "Navisworks, Forma Design Collaboration, Revizto, Solibri, and issue-tracking tools."),
         ("spooling.html", f"{counts['spooling'][0]} tools", "Spooling &amp; fabrication", "SysQue, Fabrication, EVOLVE, MSUITE, Stratus, and steel shop platforms."),
         ("visualization.html", f"{counts['visualization'][0]} tools", "Visualization", "Enscape, Twinmotion, Lumion, D5, V-Ray, and related renderers."),
         ("scanning.html", f"{counts['scanning'][0]} scanners", "Scanning hardware", "Leica, FARO, Trimble, NavVis, Matterport, and other scan-to-BIM lasers."),
@@ -430,52 +432,52 @@ def write_updates():
     html += f"""  <article>
     <div class="log">
       <h2>Site launch</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>The first public version of the BIM Reference Library went live, with five guides — Modeling, Revit add-ins, Coordination &amp; clash, Spooling &amp; fabrication, and Visualization — plus this updates page. Popularity captions were researched in November 2026. See CHANGELOG.md in the repository for sources.</p>
     </div>
     <div class="log">
       <h2>Product cards render fix</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Fixed a JavaScript typo that left section pages without their product cards after the first deploy. Hover glow now also applies to those cards, not only the homepage section tiles.</p>
     </div>
     <div class="log">
       <h2>Custom domain and Git auto-deploy</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>The site now lives at <a href="https://bimchart.net">bimchart.net</a>. The pages.dev address still works; search engines are pointed at the .net copy. Pushing to the GitHub <code>main</code> branch now publishes automatically.</p>
     </div>
     <div class="log">
       <h2>Auto-deploy on push confirmed</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>The Cloudflare Workers and Pages GitHub App now has access to this repository, so a push to <code>main</code> publishes the site without a manual deploy.</p>
     </div>
     <div class="log">
       <h2>Ko-fi footer</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Every page now has the same Ko-fi support line used on ammochart.net.</p>
     </div>
     <div class="log">
       <h2>Footer matches other sites</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>The page footer is now only the shared Ko-fi line used on ammochart.net and Marcus's other sites. The homepage also has the "Last updated / See what changed" line, like ammochart's home page.</p>
     </div>
     <div class="log">
       <h2>Cost ratings on every card</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Each product card now has a Cost row on a Free / $ / $$ / $$$ / $$$$ scale, with a caption citing a published price or marking the band as an estimate. You can sort each guide cheapest-first or priciest-first.</p>
     </div>
     <div class="log">
       <h2>Comparison charts, not more cards</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Section pages are now compact, horizontally scrollable comparison charts in the same style as the ammo reference charts: sticky headers, filter chips, click-to-sort columns, and a small visual in the first column. That visual is the product’s desktop or app icon when we could find an official one, or a generated initials tile if we could not.</p>
     </div>
     <div class="log">
       <h2>Official icons and learning-curve header</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Replaced generated initials tiles with official app icons or official product/vendor marks on all five section charts wherever those assets could be found. The Learning curve column now notes “editorial rating” once in the header instead of repeating “editorial” on every row.</p>
     </div>
     <div class="log">
       <h2>Scanning hardware and AEC drones</h2>
-      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p><time datetime="{NOV13_ISO}">{NOV13}</time></p>
       <p>Added two new guides — Scanning hardware and Drones for AEC and BIM — each with a homepage tile and the same scrollable comparison chart used on the software sections. First-column visuals are official product photos when we could fetch them, or a generated illustration if not. Popularity is editorial on these pages (the Confluence 2025 survey is software-only). Cost is a purchase-price band with official or reseller citations, or an estimate when the vendor only quotes.</p>
     </div>
     <div class="log">
@@ -493,12 +495,27 @@ def write_updates():
       <h2>Clearer answers and search clean-up</h2>
       <p><time datetime="{NOV20_ISO}">{NOV20}</time></p>
       <p>Each guide now opens with a short, plain-English answer to its main question (for example, which modeling software firms use most) and ends with a short FAQ. Every fact in them comes from the chart rows and source notes already on the page. The homepage has the same intro and FAQ.</p>
-      <p>Every chart now loads with its rows already in the page, so it appears without waiting for JavaScript and does not jump as it loads. Filters, search, and sorting still work the same. Product images load lazily. Pages have clearer titles and descriptions, structured data, a sitemap with real last-changed dates, and a short <a href="/llms.txt">llms.txt</a> summary for AI search tools. Links now use the site’s clean addresses (for example /modeling). No product data or ratings changed. “Data last checked” stays {CHECKED}.</p>
+      <p>Every chart now loads with its rows already in the page, so it appears without waiting for JavaScript and does not jump as it loads. Filters, search, and sorting still work the same. Product images load lazily. Pages have clearer titles and descriptions, structured data, a sitemap with real last-changed dates, and a short <a href="/llms.txt">llms.txt</a> summary for AI search tools. Links now use the site’s clean addresses (for example /modeling). No product data or ratings changed. “Data last checked” stays {NOV13}.</p>
     </div>
     <div class="log">
       <h2>Self-hosted fonts</h2>
-      <p><time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
+      <p><time datetime="{NOV24_ISO}">{NOV24}</time></p>
       <p>The site now serves IBM Plex Sans, IBM Plex Mono, and Rajdhani from its own files instead of loading them from Google Fonts, so a visit no longer contacts Google just to draw the page. The typefaces and weights are unchanged.</p>
+    </div>
+    <div class="log">
+      <h2>December 2026 data check</h2>
+      <p><time datetime="{CHECKED_ISO}">{CHECKED}</time></p>
+      <p>Every product on every chart was re-checked for current version, price, ownership, and working links. Changes:</p>
+      <ul>
+        <li><strong>Modeling:</strong> Rhino price now refers to Rhino 9 (released October 2026, still $995). Bentley OpenBuildings Designer now shows an official price (from $3,844 a year), so its cost moved from an estimated $$$$ to a cited $$$. BricsCAD BIM is now made by Octave, the Hexagon spin-off formerly known as Bricsys, and cites Octave’s €901-a-year price. SketchUp, Archicad, and OpenBuildings links updated to their new addresses.</li>
+        <li><strong>Revit add-ins:</strong> COINS Auto-Section Box removed (its App Store listing is gone). UNIFI Pro is now Autodesk Content Catalog, included with Revit, AutoCAD, and AEC Collection subscriptions. AGACAD is now Be.Smart by ARKANCE. RevitLookup moved to the lookup-foundation GitHub. CTC and Xrev links updated.</li>
+        <li><strong>Coordination &amp; clash:</strong> BIM Collaborate Pro renamed to Autodesk Forma Design Collaboration. Fixed the broken Newforma Konekt link. BIMcollab link updated.</li>
+        <li><strong>Spooling &amp; fabrication:</strong> No changes. Prices and links checked.</li>
+        <li><strong>Visualization:</strong> D5 Render now cites D5’s official Pro price ($360 a year). Chaos Vantage cites its V-Ray Collection and Corona Collection prices. Enscape and Fuzor links updated.</li>
+        <li><strong>Scanning:</strong> Leica RTC360 replaced by the new Leica RTC series (RTC300 / 500 / 700), still $46,000 at the official Leica shop. Leica ScanStation P50 removed (Leica says the RTC series replaces it), and FARO ZEB Horizon removed (discontinued; FARO Orbis is its successor). FARO is now listed as FARO Insight (AMETEK). Fixed the broken FARO Orbis and NavVis VLX 3 links.</li>
+        <li><strong>Drones:</strong> DJI Matrice 350 RTK replaced by its successor, the Matrice 400 ($10,450 aircraft at an authorized reseller). DJI Mavic 3 Enterprise removed (out of production; the Matrice 4E replaces it). Autel EVO Max 4T now listed as the V2. eBee X is now made by EagleNXT (formerly AgEagle).</li>
+      </ul>
+      <p>The homepage search, FAQs, and source notes were updated to match. Popularity ratings did not change. Prices that could not be confirmed stay as they were or are marked as estimates.</p>
     </div>
   </article>
 </div>
@@ -619,7 +636,7 @@ The November 2026 research notes and source list live in `CHANGELOG.md`.
 
 All notable changes to the BIM Reference Library, with sources.
 
-## {CHECKED} — Initial public release
+## {NOV13} — Initial public release
 
 Published the first version of the site: homepage plus five section guides (Modeling, Revit add-ins, Coordination & clash, Spooling & fabrication, Visualization), an Updates page, sitemap, robots.txt, and a 404 page.
 
@@ -643,37 +660,37 @@ Popularity scores are 1–5 judgments (halves allowed), relative to other produc
 - Spooling & fabrication: {stats['spooling'][0]} (sourced {stats['spooling'][1]}, editorial {stats['spooling'][2]})
 - Visualization: {stats['visualization'][0]} (sourced {stats['visualization'][1]}, editorial {stats['visualization'][2]})
 
-## {CHECKED} — Product cards render fix
+## {NOV13} — Product cards render fix
 
 Fixed a JavaScript typo (`initCatalog` required a `#catalog` element that the pages did not include), which left section pages without product cards after the first deploy. Hover glow now also applies to product cards, not only homepage section tiles.
 
-## {CHECKED} — Custom domain and Git auto-deploy
+## {NOV13} — Custom domain and Git auto-deploy
 
 The canonical site address is now [https://bimchart.net](https://bimchart.net). `bimchart.pages.dev` remains available and points search engines at the .net copy via canonical tags and `_headers`. Automatic production deploys on push to `main` were enabled by reconnecting the GitHub source on the Cloudflare Pages project.
 
-## {CHECKED} — Auto-deploy on push confirmed
+## {NOV13} — Auto-deploy on push confirmed
 
 Production deploys now start automatically when commits are pushed to `main`, after the Cloudflare Workers and Pages GitHub App was granted access to this repository.
 
-## {CHECKED} — Ko-fi footer
+## {NOV13} — Ko-fi footer
 
 Added the same Ko-fi support line used on ammochart.net to every page footer.
 
-## {CHECKED} — Footer matches other sites
+## {NOV13} — Footer matches other sites
 
 The page footer is now only the shared Ko-fi line used on ammochart.net and Marcus's other sites. The homepage also has the "Last updated / See what changed" line, like ammochart's home page.
 
-## {CHECKED} — Cost ratings
+## {NOV13} — Cost ratings
 
 Added a Cost row (Free / $ / $$ / $$$ / $$$$) to every product card, researched in November 2026 from vendor pricing pages and official shops. Bands: Free (no license fee); $ under about $500/year; $$ about $500–2,000/year; $$$ about $2,000–5,000/year; $$$$ about $5,000+/year or quote-only enterprise with no public list price. Captions cite the source or say the rating is an estimate. No prices were invented. Sort options now include cheapest first and priciest first.
 
 Official figures used include Autodesk list prices for Revit ($3,005/year), AutoCAD ($2,095/year), Navisworks Manage ($2,835/year), 3ds Max ($2,010/year), and Forma Site Design ($700/year); Graphisoft Archicad Studio ($2,414/year); Vectorworks Architect ($1,530/year); ALLPLAN Concept ($2,892/year); SketchUp Pro ($399/year); the RhinoARQ bundle ($1,695 perpetual); Chaos Enscape Solo ($574.80/year), V-Ray Solo ($540/year), and Veras Pro ($348/year); Twinmotion ($445/year over the $1M revenue threshold); Lumion Pro ($1,149/year); AVAIL ($250/year); DiRootsOne Premium ($120/year US / €100); IdeateApps ($495/year); CTC BIM Project Suite ($410); Bird Tools individual apps ($10–$49.50/year); Victaulic Tools for Revit ($200/license); Solibri Essential (€1,428/year); and BIMcollab Zoom Single (about €720/year). Many fabrication, coordination, and specialist tools remain quote-only.
 
-## {CHECKED} — Comparison charts
+## {NOV13} — Comparison charts
 
 Replaced the product-card grids on all five section pages with a compact, horizontally scrollable comparison chart in the same layout as the ammo reference charts (filter chips, count, sticky sortable headers, first-column visual, and a mobile scroll hint). The first column shows a 128 px desktop/app icon for each product, stored in /icons and not hotlinked. Official vendor or App Store icons were used when they could be found; the rest are generated initials tiles in the same rounded-square style. Popularity, cost, captions, filters, and cheapest/priciest sort options are unchanged.
 
-## {CHECKED} — Official icons and learning-curve header
+## {NOV13} — Official icons and learning-curve header
 
 Replaced generated initials tiles with official app icons or official product/vendor marks for 17 products, stored locally in /icons and shown on all five section charts: Revit (official 3D R badge from the Autodesk Revit Logo SVG on Wikimedia Commons); Archicad (official Graphisoft icon, Commons File:Archicad.svg); OpenBuildings (official Bentley Systems logo fitted on a tile; no product-specific app icon found); ALLPLAN (official ring mark from the Commons logo SVG); BricsCAD BIM (official mark from the Commons BricsCAD logo); CTC (official CTC wordmark from ctcsoftware.com); RevitLookup (official ProductIcon.png from lookup-foundation/RevitLookup); Bird Tools (official logo from birdtools-developers.com); Xrev Transmit (official Xrev mark from xrev.com.au); Newforma Konekt (official Newforma App Store icon); Solibri (official S app icon from solibri.com); Enscape (official E mark from the Commons Enscape logo SVG); Twinmotion (official product mark; vendor icon paths returned HTTP 403); 3ds Max (official 2022 rebrand desktop icon on Commons); V-Ray (official Chaos product icon from static.chaos.com); Vantage (official Chaos Vantage logo from static.chaos.com); and Victaulic Tools for Revit (official Victaulic logo; the SpoolTracker app icon was not used because it is a different product).
 
@@ -681,7 +698,7 @@ Nine tiles remain generated initials because no distinct official app icon or pr
 
 On all five section charts, the Learning curve column now carries a single “editorial rating” note in the header. The per-row “editorial” caption was removed. The notes section still explains that learning-curve labels are editorial.
 
-## {CHECKED} — Scanning hardware and AEC drones
+## {NOV13} — Scanning hardware and AEC drones
 
 Added two new section guides — Scanning hardware and Drones for AEC and BIM — with homepage tiles, nav links on every page, sitemap entries, and the same ammo-style comparison chart used on the software sections (filter chips, search, sort, sticky sortable headers, mobile scroll hint, first-column visual, popularity and cost with source captions, and a header-level “editorial rating” note on Learning curve). Hardware charts add comparison columns for type, range, accuracy, and scan speed (scanners) or payload, flight time, RTK, and LiDAR (drones). Those extra columns appear only on the new pages; the five software charts are unchanged.
 
@@ -711,11 +728,24 @@ On viewports 1099 px and narrower, the sticky top navigation collapses to a sing
 - Chart rows are now rendered into the HTML by the generator (same markup and default popularity sort as `app.js`), so crawlers and no-JS readers see the full chart and the table no longer shifts on load. Applied to all seven charts. Images use `loading="lazy"` and `decoding="async"` with fixed width/height.
 - `sitemap.xml` has `<lastmod>` from git history; `robots.txt` allows everyone and names GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot, and others; new `/llms.txt` summary; IndexNow key file `{INDEXNOW_KEY}.txt`.
 - Google Fonts CSS loads without blocking first paint; static icons/CSS/JS get cache headers; the Ko-fi footer link is underlined so it is distinguishable in text (wording unchanged). Each guide links to the other guides.
-- Product data, ratings, and sources did not change. “Data last checked” stays {CHECKED}.
+- Product data, ratings, and sources did not change. “Data last checked” stays {NOV13}.
 
-## {UPDATED} — Self-hosted fonts
+## {NOV24} — Self-hosted fonts
 
 IBM Plex Sans (400–700, variable latin woff2), IBM Plex Mono (400, 500), and Rajdhani (600, 700) are now served from `/fonts` with `@font-face` rules in `theme.css`. Google Fonts `<link>` and preconnect tags were removed from every page. The files are the same latin subsets Google Fonts was already serving. All three families are licensed under the SIL Open Font License; the license texts are in `/fonts`. Look, weights, and typography CSS are unchanged.
+
+## {CHECKED} — December 2026 data check
+
+Every row on all seven charts was re-checked for version, price, ownership, and link status (all 77 outbound URLs requested over HTTP; redirects updated when the destination is the same product). Popularity ratings are unchanged. Sources, all checked December 2026:
+
+- Modeling: Rhino 9 released Oct 28, 2026, $995 new license (rhino3d.com/sales); VisualARQ 3 $795, RhinoARQ $1,695, VisualARQ 3.13 supports Rhino 9 (visualarq.com). Bentley OpenBuildings Designer “Starting at $3,844.00 USD” 12-month license (bentley.com eStore) — cost $$$$ estimate → $$$ cited. BricsCAD: Bricsys is now Octave (Hexagon spin-off completed May 28, 2026); BricsCAD BIM €901/year single seat (bricscad.octave.com). Unchanged: Revit $3,005, AutoCAD $2,095, SketchUp Pro $399, Forma $700, Archicad $2,414/$2,840/$5,700, ALLPLAN, Vectorworks $1,530. Link updates: SketchUp → sketchup.trimble.com/en, Archicad → graphisoft.com/en-us/plans-and-products/archicad/, OpenBuildings → bentley.com/en/products/openbuildings-designer/, BricsCAD → bricscad.octave.com/bricscad/bim.
+- Revit add-ins: COINS Auto-Section Box removed (Autodesk App Store link now ends at a marketplace 404; no official download). UNIFI Pro → Autodesk Content Catalog (unifilabs.com redirects to Autodesk; Content Catalog included at no extra cost with Forma Data Management / Essentials, per the Autodesk Content Catalog FAQ); cost Free (included), new generated “CC” tile. AGACAD → Be.Smart by ARKANCE (agacad.com now shows ARKANCE Be.Smart). RevitLookup → github.com/lookup-foundation/RevitLookup. CTC → ctcsoftware.com, Xrev → xrev.com.au. Unchanged: AVAIL $250, DiRoots, Ideate $495/$795/$2,495, Bird Tools.
+- Coordination: BIM Collaborate Pro → Autodesk Forma Design Collaboration (name only; CAD Masters $925 listing still cited). Newforma Konekt link was broken (redirected to an image) → newforma.com/newforma-konekt/. BIMcollab → bimcollab.com/en/. Unchanged: Navisworks Manage $2,835, Solibri, Revizto, Dalux, Verity, Trimble Connect.
+- Spooling: no changes (Victaulic $200; Advance Steel and Fabrication pages still show no numeric price).
+- Visualization: D5 Render Pro $360/year (d5render.com/posts/d5-pricing-update, Nov 3, 2026) — caption now sourced. Chaos Vantage via V-Ray Collection $1,210.80/year or Corona Collection $994.80/year (chaos.com/pricing). Enscape → chaos.com/enscape, Fuzor → kalloctech.com. Unchanged: Enscape $574.80, Twinmotion $445, 3ds Max $2,010, Lumion, V-Ray $540, Veras $348.
+- Scanning: Leica’s June 9, 2026 release says the RTC300/500/700 series replaces the RTC360/LT and ScanStation P30/P40/P50. RTC360 row → Leica RTC series (official shop $46,000 for the RTC300 kit; specs from the official spec sheet; new photo tile from Leica’s RTC300 image). P50 removed. FARO ZEB Horizon removed (discontinued; Orbis is the successor). FARO maker → FARO Insight (AMETEK). Orbis link (404) → faro.com/en/Products/Hardware/FARO-Orbis-Mobile-Laser-Scanner; NavVis VLX 3 → navvis.com/vlx-3; BLK360 → its new Leica URL. Unchanged: BLK360 $26,500, BLK2GO $37,500, Matterport Pro3 $1,995, FARO Focus and Orbis Moss Geospatial prices.
+- Drones: DJI Matrice 350 RTK → DJI Matrice 400 (successor; official M400 page for 59 min / 6 kg; Vertex Unmanned M400 $10,450, Zenmuse L2 $15,490, L3 $17,400, P1 $6,500; rated on aircraft + L2 ≈ $26,000, band $$). DJI Mavic 3 Enterprise removed (production ended; Matrice 4E replaces it). Autel → EVO Max 4T V2 (autelrobotics.com/productdetail/evo-max-4t/). eBee X → EagleNXT (eaglenxt.com/products/drones/ebee-series/ebee-x/, 90 min). Unchanged: Matrice 4E $5,189; Skydio, Freefly, Wingtra, Autel, EagleNXT quote-only.
+- Not verified this pass: Vectorworks pricing page did not load directly (price kept from search-cited store figures); Kiwi Codes price; Freefly store (fetch got a 403); numeric prices for quote-only products.
 """)
     print("wrote sitemap, robots, _headers, README, CHANGELOG")
 

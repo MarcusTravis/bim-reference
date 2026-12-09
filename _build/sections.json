@@ -19,7 +19,7 @@
     "description": "Widely used Revit plugins for production, data, content, and automation.",
     "lede": "The add-ins worth knowing if you work in Revit: pyRevit, DiRoots, Ideate, CTC, and others that save daily clicks.",
     "relative": "Scores are relative to the other Revit add-ins on this page.",
-    "limits": "Primary source: the same Confluence 2025 inventory (counts of firms indicating use). Autodesk App Store ranks and older review recaps are cited where the inventory is silent (notably Bird Tools and historical COINS Auto-Section Box reviews). COINS has since been reported removed from the App Store \u2014 that status is noted on the card. Xrev Transmit and AGACAD are editorial estimates because no 2025\u20132026 firm count was found this session."
+    "limits": "Primary source: the same Confluence 2025 inventory (counts of firms indicating use). Autodesk App Store ranks and older review recaps are cited where the inventory is silent (notably Bird Tools). COINS Auto-Section Box was removed from this chart in December 2026 because its Autodesk App Store listing is gone and no official download was found. Autodesk Content Catalog (formerly UNIFI Pro) uses the UNIFI Pro firm count from Confluence 2025. Xrev Transmit and Be.Smart (formerly AGACAD) are editorial estimates because no 2025\u20132026 firm count was found this session."
   },
   {
     "file": "coordination.html",
@@ -28,7 +28,7 @@
     "title": "Coordination and clash detection",
     "noun": "coordination tools",
     "description": "Federated-model, clash, issue-tracking, and scan-vs-model tools.",
-    "lede": "The tools teams use to smash models together, find clashes, and track issues: Navisworks, BIM Collaborate, Revizto, and related checkers.",
+    "lede": "The tools teams use to smash models together, find clashes, and track issues: Navisworks, Forma Design Collaboration, Revizto, and related checkers.",
     "relative": "Scores are relative to the other coordination tools on this page.",
     "limits": "Primary source: Confluence 2025 (Navisworks 71% of firms; Autodesk Construction Cloud 94%; Docs 76%; BIM 360 63%; plus inventory counts for Revizto, Trimble Connect, BIM Track/Newforma, and Solibri). Dalux, BIMcollab Zoom, and Verity are editorial estimates \u2014 they are real, widely discussed products, but this session did not find a comparable firm-penetration figure."
   },
@@ -63,7 +63,7 @@
     "description": "Laser, LiDAR, and point-cloud scanners commonly used by BIM and AEC firms for scan-to-BIM and as-builts.",
     "lede": "The terrestrial, SLAM, and handheld scanners BIM teams actually take to site for as-builts and scan-to-BIM \u2014 from Leica and FARO tripods to NavVis wearables and Matterport.",
     "relative": "Scores are relative to the other scanners on this page, not a universal ranking of all survey instruments.",
-    "limits": "The Confluence 2025 AEC Tech Stack Survey covers software only and has no product-level scanner penetration figures. A BuiltWorlds 2026 Field Solutions reality-capture report found that among organizations already using reality capture, LiDAR scanners were used by 81% (drones 100%, 360 photography 88%) \u2014 a category-level figure, not a product share. Popularity on this page is therefore an editorial judgment, with no invented firm-percentage or review counts. Cost uses a purchase-price band for one unit; official Leica shop prices and clearly labeled reseller listings are cited where they could be checked in November 2026. Quote-only products are marked as estimates. Specs in the Type, Range, Accuracy, and Scan speed columns are taken from official vendor pages checked this session, or left qualitative when a number was not on the page.",
+    "limits": "The Confluence 2025 AEC Tech Stack Survey covers software only and has no product-level scanner penetration figures. A BuiltWorlds 2026 Field Solutions reality-capture report found that among organizations already using reality capture, LiDAR scanners were used by 81% (drones 100%, 360 photography 88%) \u2014 a category-level figure, not a product share. Popularity on this page is therefore an editorial judgment, with no invented firm-percentage or review counts. Cost uses a purchase-price band for one unit; official Leica shop prices and clearly labeled reseller listings are cited where they could be checked (re-checked December 2026). Quote-only products are marked as estimates. Specs in the Type, Range, Accuracy, and Scan speed columns are taken from official vendor pages checked this session, or left qualitative when a number was not on the page.",
     "firstCol": "Scanner",
     "kind": "hardware",
     "extraCols": [
@@ -94,7 +94,7 @@
     "description": "Reality-capture, photogrammetry, and LiDAR drones commonly used by BIM and AEC firms for site survey and as-builts.",
     "lede": "The aircraft BIM and survey teams fly for photogrammetry and aerial LiDAR \u2014 DJI enterprise platforms first, plus the US-made, VTOL, and fixed-wing options that show up beside them.",
     "relative": "Scores are relative to the other AEC/BIM reality-capture drones on this page.",
-    "limits": "The Confluence 2025 AEC Tech Stack Survey covers software only and has no product-level drone penetration figures. BuiltWorlds 2026 reported that drones were used by 100% of surveyed organizations that already use reality capture \u2014 again a category-level figure, not a brand share. Popularity here is an editorial judgment; no firm-percentage or review counts were invented. Cost is a purchase-price band for one aircraft or a clearly described kit. DJI figures are authorized-reseller listings from Vertex Unmanned and Indy Drone Supply, checked November 2026, because the official DJI store did not return a public US list price to this session. Quote-only aircraft are marked as estimates. Flight time and payload notes come from official vendor pages checked this session.",
+    "limits": "The Confluence 2025 AEC Tech Stack Survey covers software only and has no product-level drone penetration figures. BuiltWorlds 2026 reported that drones were used by 100% of surveyed organizations that already use reality capture \u2014 again a category-level figure, not a brand share. Popularity here is an editorial judgment; no firm-percentage or review counts were invented. Cost is a purchase-price band for one aircraft or a clearly described kit. DJI figures are authorized-reseller listings from Vertex Unmanned, re-checked December 2026, because the official DJI store did not return a public US list price to this session. Quote-only aircraft are marked as estimates. Flight time and payload notes come from official vendor pages checked this session.",
     "firstCol": "Drone",
     "kind": "hardware",
     "extraCols": [

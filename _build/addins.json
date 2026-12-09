@@ -18,7 +18,7 @@
     "url": "https://github.com/pyrevitlabs/pyRevit",
     "cost": 0,
     "costSourced": true,
-    "costCaption": "Free and open source; no license fee (github.com/pyrevitlabs/pyRevit, checked Nov 2026).",
+    "costCaption": "Free and open source; no license fee (github.com/pyrevitlabs/pyRevit, checked Dec 2026).",
     "icon": "pyrevit",
     "iconOfficial": true
   },
@@ -41,7 +41,7 @@
     "url": "https://www.getavail.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Official plans: free single-user tier; paid AVAIL $250/year or $25/month (getavail.com/pricing, checked Nov 2026). Rated on the paid single-user plan.",
+    "costCaption": "Official plans: free single-user tier; paid AVAIL $250/year or $25/month (getavail.com/pricing, checked Dec 2026). Rated on the paid single-user plan.",
     "icon": "avail",
     "iconOfficial": true
   },
@@ -64,7 +64,7 @@
     "url": "https://diroots.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Premium \u20ac100/user/year; US price $120/user/year via ATG USA. A free feature-limited tier exists (diroots.com/revit-plugins/dirootsone/, checked Nov 2026). Rated on Premium.",
+    "costCaption": "Premium \u20ac100/user/year; US price $120/user/year via ATG USA. A free feature-limited tier exists (diroots.com/revit-plugins/dirootsone/, checked Dec 2026). Rated on Premium.",
     "icon": "diroots",
     "iconOfficial": true
   },
@@ -88,7 +88,7 @@
     "url": "https://ideatesoftware.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "IdeateApps official: $495/year standalone ($795 network). Automation starts at $2,495/year; Enterprise is quote (ideatesoftware.com/ideateapps-purchase, checked Nov 2026). Rated on the published IdeateApps standalone seat; a full-suite office costs more.",
+    "costCaption": "IdeateApps official: $495/year standalone ($795 network). Automation starts at $2,495/year; Enterprise is quote (ideatesoftware.com/ideateapps-purchase, checked Dec 2026). Rated on the published IdeateApps standalone seat; a full-suite office costs more.",
     "icon": "ideate",
     "iconOfficial": true
   },
@@ -108,16 +108,16 @@
     "learn": "Moderate",
     "pro": "Batch and standards tools BIM managers have relied on for years",
     "con": "Published street pricing is limited; you usually talk to sales",
-    "url": "https://www.ctcsoftware.com/",
+    "url": "https://ctcsoftware.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Official shop: BIM Project Suite $410; BIM Manager Suite $900; BIM Data Suite $2,200; BIM Batch Suite $290 (ctcsoftware.com/shop, checked Nov 2026). Rated on Project Suite, the common starting set.",
+    "costCaption": "Official shop: BIM Project Suite $410; BIM Manager Suite $900; BIM Data Suite $2,200; BIM Batch Suite $290 (ctcsoftware.com/shop, checked Dec 2026). Rated on Project Suite, the common starting set.",
     "icon": "ctc",
     "iconOfficial": true
   },
   {
     "name": "RevitLookup",
-    "maker": "Jeremy Tammik and contributors",
+    "maker": "Lookup Foundation and contributors",
     "knownFor": "A free API inspector that shows what Revit actually stores on an element.",
     "tags": [
       "Free",
@@ -131,10 +131,10 @@
     "learn": "Moderate \u2014 aimed at power users and developers",
     "pro": "The fastest way to understand parameters and element data",
     "con": "It is a diagnostic tool, not a production toolbar for every user",
-    "url": "https://github.com/jeremytammik/RevitLookup",
+    "url": "https://github.com/lookup-foundation/RevitLookup",
     "cost": 0,
     "costSourced": true,
-    "costCaption": "Free and open source; no license fee (github.com/jeremytammik/RevitLookup, checked Nov 2026).",
+    "costCaption": "Free and open source; no license fee (github.com/lookup-foundation/RevitLookup, checked Dec 2026).",
     "icon": "revitlookup",
     "iconOfficial": true
   },
@@ -157,31 +157,9 @@
     "url": "https://www.birdtools-developers.com/",
     "cost": 1,
     "costSourced": true,
-    "costCaption": "Official shop: individual tools $10\u2013$49.50/year (e.g. Tag Alignment $10, Clash Preventor $20, Raven $49.50). Several tools are free (birdtools-developers.com/shop.html, checked Nov 2026).",
+    "costCaption": "Official shop: individual tools $10\u2013$49.50/year (e.g. Tag Alignment $10, Clash Preventor $20, Raven $49.50). Several tools are free (birdtools-developers.com/shop.html, checked Dec 2026).",
     "icon": "bird-tools",
     "iconOfficial": true
-  },
-  {
-    "name": "COINS Auto-Section Box",
-    "maker": "COINS",
-    "knownFor": "A long-time favorite for quickly building and toggling 3D section boxes, including in links.",
-    "tags": [
-      "Productivity",
-      "Windows"
-    ],
-    "price": null,
-    "pop": 3.5,
-    "sourced": true,
-    "popCaption": "34 firms listed it in Confluence 2025. It was historically a top Autodesk App Store download (including a mid-2024 recap at 5 stars with 130 reviews). Autodesk forum posts in 2025-2026 report the App Store listing was later taken down \u2014 confirm a current official installer before installing \u00b7 checked Nov 2026",
-    "learn": "Gentler",
-    "pro": "Still widely remembered as the fastest section-box workflow",
-    "con": "Official distribution has been disrupted; do not grab unofficial copies",
-    "url": "https://apps.autodesk.com/RVT/en/Detail/Index?id=8920075109543819118&appLang=en&os=Win64",
-    "cost": 1,
-    "costSourced": false,
-    "costCaption": "Taken down from the Autodesk App Store; no current public price found. Editorial estimate $ \u00b7 checked Nov 2026.",
-    "icon": "coins",
-    "iconOfficial": false
   },
   {
     "name": "Bonus Tools (Kiwi Codes)",
@@ -206,9 +184,9 @@
     "iconOfficial": true
   },
   {
-    "name": "UNIFI Pro",
-    "maker": "UNIFI Labs",
-    "knownFor": "An older generation of firm-wide Revit content management (the Confluence survey marks it as legacy).",
+    "name": "Autodesk Content Catalog (formerly UNIFI Pro)",
+    "maker": "Autodesk",
+    "knownFor": "Autodesk\u2019s cloud library for approved Revit families and CAD content, with an in-Revit add-in; the successor to UNIFI Pro, which Autodesk is retiring.",
     "tags": [
       "Content library",
       "Windows"
@@ -216,15 +194,15 @@
     "price": null,
     "pop": 3,
     "sourced": true,
-    "popCaption": "15 firms listed UNIFI Pro (legacy) in Confluence 2025, versus 68 for AVAIL \u00b7 checked Nov 2026",
+    "popCaption": "15 firms listed UNIFI Pro (legacy) in Confluence 2025, versus 68 for AVAIL. No separate survey count yet for Content Catalog \u00b7 checked Dec 2026",
     "learn": "Moderate",
-    "pro": "Some offices still have libraries and workflows built around it",
-    "con": "The 2025 survey already labels the listing as legacy \u2014 check the vendor's current product",
-    "url": "https://unifilabs.com/",
-    "cost": 2,
-    "costSourced": false,
-    "costCaption": "No public list price found on unifilabs.com this session; sold as a subscription quote. Editorial estimate $$ \u00b7 checked Nov 2026.",
-    "icon": "unifi",
+    "pro": "No extra cost if your firm already has Revit, AutoCAD, the AEC Collection, or Forma Data Management",
+    "con": "Not every UNIFI Pro feature carried over, and setup runs through Autodesk\u2019s cloud admin",
+    "url": "https://www.autodesk.com/products/autodesk-docs/features/content-catalog",
+    "cost": 0,
+    "costSourced": true,
+    "costCaption": "No separate price: included at no additional cost with Forma Data Management and Forma Data Management Essentials, which come with standalone Revit, AutoCAD, and Civil 3D subscriptions and the AEC Collection (autodesk.com Content Catalog FAQ, checked Dec 2026). UNIFI Pro itself is being retired (unifilabs.com now redirects to Autodesk).",
+    "icon": "content-catalog",
     "iconOfficial": false
   },
   {
@@ -251,9 +229,9 @@
     "iconOfficial": true
   },
   {
-    "name": "AGACAD",
-    "maker": "AGACAD",
-    "knownFor": "Wood and metal framing, cut openings, and other construction-oriented Revit automation.",
+    "name": "Be.Smart (formerly AGACAD)",
+    "maker": "ARKANCE (formerly AGACAD)",
+    "knownFor": "Wood and metal framing, cut openings, and other construction-oriented Revit automation, now sold under the ARKANCE Be.Smart name.",
     "tags": [
       "Productivity",
       "Structure",
@@ -266,10 +244,10 @@
     "learn": "Moderate",
     "pro": "Purpose-built framing and opening tools that generic Revit lacks",
     "con": "No independent 2025-2026 firm-survey count found this session",
-    "url": "https://agacad.com/",
+    "url": "https://arkance.world/global/products/be-smart/building",
     "cost": 2,
     "costSourced": false,
-    "costCaption": "No public list price found on agacad.com this session; tools are sold as a product family, often by quote. Editorial estimate $$ \u00b7 checked Nov 2026.",
+    "costCaption": "No public list price found on arkance.world this session; Be.Smart tools are sold through ARKANCE offices and resellers, often by quote. Editorial estimate $$ \u00b7 checked Dec 2026.",
     "icon": "agacad",
     "iconOfficial": false
   }
